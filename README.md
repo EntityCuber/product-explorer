@@ -12,6 +12,12 @@ A Flutter app for browsing products from the [DummyJSON Products API](https://du
 - Product details with image gallery, pricing, specifications and reviews
 - Offline access to previously fetched products and viewed images
 
+## Screenshots
+
+| Product list | Product details |
+| --- | --- |
+| <img src="screenshots/listing.png" width="280" alt="Product list"> | <img src="screenshots/details.png" width="280" alt="Product details"> |
+
 ## Setup
 
 Requirements:
